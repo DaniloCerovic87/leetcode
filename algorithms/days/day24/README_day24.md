@@ -1,4 +1,4 @@
-# Day 25 - Two Pointers and Greedy
+# Day 24 - Two Pointers and Greedy
 
 ## Problems solved
 
