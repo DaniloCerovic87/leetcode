@@ -45,17 +45,13 @@ package days.day33;
  */
 public class MaximumDepthOfBinaryTree {
 
-    public static int maxDepth(TreeNode root) {
-        return dfsPostOrder(root);
-    }
-
-    private static int dfsPostOrder(TreeNode node) {
+    public static int maxDepth(TreeNode node) {
         if (node == null) {
             return 0;
         }
 
-        int left = dfsPostOrder(node.left);
-        int right = dfsPostOrder(node.right);
+        int left = maxDepth(node.left);
+        int right = maxDepth(node.right);
 
         return 1 + Math.max(left, right);
     }
